@@ -1,0 +1,59 @@
+public/i18n/en.json
+  s_b1b51fdf696978::t_212793616faf31 18-22,91,93-94,100-101,107
+  s_b1b51fdf696978::t_c2ec959f1a28eb 14-17,23,36,46,48,53,99,104-106
+  s_b1b51fdf696978::t_36f98caac4d3d0 72-77
+  s_b1b51fdf696978::t_d082ab59d63421 69
+src/app/pages/skills/skills.component.html
+  s_b1b51fdf696978::t_b6312f3fcf03ee 26
+src/app/pages/about/about.component.html
+  s_b1b51fdf696978::t_212793616faf31 52,56
+public/i18n/es.json
+  s_b1b51fdf696978::t_c2ec959f1a28eb 14-17,23,36,46,48,53,99,104-106
+  s_b1b51fdf696978::t_212793616faf31 18-22,91,93-94,100,107
+  s_b1b51fdf696978::t_36f98caac4d3d0 72-77
+  s_b1b51fdf696978::t_d082ab59d63421 69
+src/app/data/portfolio.ts
+  s_b1b51fdf696978::t_9dd08923c3a984 96-103,107-114,118-119,125,129-133,138-142,154-156,163-169,176-177,183-184,190-191,197-212,231
+  s_b1b51fdf696978::t_36f98caac4d3d0 115,134,232-266
+  s_b1b51fdf696978::t_b288a83dffa6bf 116-117,126-128,135-137,143-148,157,175,274,282,284
+public/media/projects/inerxia-architecture.svg
+  s_b1b51fdf696978::t_f350ddb3d744d9 1-75
+public/media/skills/grafana.svg
+  s_b1b51fdf696978::t_ccf06f34431f4b 1-57
+public/media/skills/hono.svg
+  s_b1b51fdf696978::t_f5c83a9ee3a0a0 1-10
+public/media/skills/k6.svg
+  s_b1b51fdf696978::t_cf5617731fd519 1-4
+public/media/skills/mcp.svg
+  s_b1b51fdf696978::t_f2f60088684586 1-11
+public/media/skills/nodejs.svg
+  s_b1b51fdf696978::t_60b664f810efdf 1-28
+public/media/skills/postgresql.svg
+  s_b1b51fdf696978::t_eceedb7baca80a 1-22
+public/media/skills/prometheus.svg
+  s_b1b51fdf696978::t_4ea1c100fbde92 1
+public/media/skills/rabbitmq.svg
+  s_b1b51fdf696978::t_51057253f284bd 1-54
+public/media/skills/stryker.svg
+  s_b1b51fdf696978::t_0369897d5c9baa 1
+public/media/skills/tailwind.svg
+  s_b1b51fdf696978::t_f00a5a98fea3d7 1
+public/media/skills/vitest.svg
+  s_b1b51fdf696978::t_d9faae66b40dec 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4212a52f371d09334a4dea6a8a69c99e5e80018b",
+  "prompts": {},
+  "sessions": {
+    "s_b1b51fdf696978": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "71930c2e-98a1-4f0f-916c-0bf34ad0f047",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "LotusZaheer <andresfelipeuribe11@gmail.com>"
+    }
+  }
+}
