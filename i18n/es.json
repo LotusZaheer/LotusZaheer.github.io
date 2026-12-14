@@ -11,6 +11,16 @@
   "experience": {
     "eyebrow": "Trayectoria",
     "items": {
+      "inerxia": {
+        "bullet1": "Soy responsable del backend central de la plataforma: TypeScript con DDD y arquitectura hexagonal, eventos con RabbitMQ y PostgreSQL/Drizzle sobre AWS. Cada integración externa entra por un adaptador, así la lógica de negocio no depende de ningún proveedor.",
+        "bullet2": "Llevo funcionalidades de la conversación con el operador hasta producción: automatización de servicios en OLT/ONU, facturación electrónica, cobranza y agentes de IA de voz y WhatsApp (orquestación de campañas, análisis posterior a la llamada y sincronización con el CRM).",
+        "bullet3": "Desarrollo asistido por IA con barandas: spec antes del código, revisión de cada cambio y tests unitarios, de integración, e2e y de mutación (Stryker), más pruebas de carga con k6.",
+        "bullet4": "Respondo por producción: diagnostico incidentes desde la causa raíz hasta el arreglo y el despliegue, con Grafana, Loki y Prometheus.",
+        "description": "Construyo el sistema operativo para ISPs: una sola plataforma para facturación y cobranza, pagos, aprovisionamiento y suspensión automática del servicio, detección de incidentes, prevención de churn y agentes de IA de voz y WhatsApp.",
+        "duration": "Marzo 2026 — Actualidad",
+        "location": "Santander, Colombia · Remoto",
+        "role": "Founding Forward Deployed Engineer"
+      },
       "orusxpert": {
         "bullet1": "Diseñé y definí la arquitectura frontend en Angular, tomando decisiones técnicas clave y construyendo una aplicación escalable con visualización geoespacial capaz de manejar miles de puntos en tiempo real.",
         "bullet2": "Desarrollé procesamiento y optimización de rutas en Python y C++ (GeoPandas, SciPy), implementando clustering para datasets >10.000 clientes bajo restricciones operativas.",
@@ -23,7 +33,7 @@
       }
     },
     "subtitle": "Roles donde he construido producto real con equipos pequeños y entregando bajo restricción.",
-    "summary": "De optimización logística a plataformas geoespaciales. Roles full stack con énfasis en frontend Angular y servicios Python.",
+    "summary": "De la optimización logística a plataformas para ISPs. Backend en TypeScript con DDD, arquitectura hexagonal y eventos, con IA en el producto y en la forma de construirlo.",
     "summaryLabel": "Resumen",
     "yearsSub": "años en producto"
   },
@@ -33,14 +43,14 @@
   },
   "home": {
     "contact": "Contacto",
-    "description": "Full Stack Engineer con experiencia en diseño y desarrollo de aplicaciones web escalables y de alto rendimiento. Especializado en arquitectura frontend con Angular y desarrollo backend con Python, enfocado en rendimiento, mantenibilidad y buenas prácticas de ingeniería. He trabajado en soluciones orientadas a optimización logística y análisis de datos geoespaciales, comprendiendo tanto su dimensión técnica como su impacto en el negocio.",
+    "description": "Construyo el sistema operativo para ISPs en Inerxia. Me siento con los operadores, convierto sus problemas reales en producto y lo llevo de la conversación con el cliente hasta producción: facturación y cobranza, facturación electrónica, automatización de OLT/ONU y agentes de IA de voz y WhatsApp. Diseño con DDD, arquitectura hexagonal y eventos, y trabajo a diario con agentes de IA dentro de un proceso con barandas: spec antes del código, revisión de cada cambio y tests de mutación. Antes, 3,5 años construyendo BeatRide, una plataforma de optimización de rutas.",
     "greeting": "¡Hola! Soy",
-    "metaIndustries": "Industrias (logística, geo, edu)",
+    "metaIndustries": "Industrias (telecom, logística, geo)",
     "metaProjects": "Proyectos entregados",
     "metaYears": "Años de experiencia",
     "name": "Andrés Uribe",
     "status": "Disponible para proyectos · Bucaramanga, CO",
-    "title": "Ingeniero de Software",
+    "title": "Founding Forward Deployed Engineer",
     "viewProjects": "Ver Proyectos"
   },
   "others": {
@@ -54,17 +64,17 @@
     "eyebrow": "Trabajo seleccionado",
     "featured": "Destacado",
     "items": {
-      "beatrideLanding": {
-        "description": "Diseñé y desarrollé la landing page corporativa de BeatRide, una plataforma de optimización de rutas comerciales. El sitio fue construido como una Single Page Application (SPA) con React, enfocado en comunicar de forma clara y atractiva la propuesta de valor del producto: optimización de rutas de venta, distribución y ejecución en campo.",
-        "details": "\n### 1. Desarrollo Frontend con React\nConstruí la landing page completa como una SPA en **React**, priorizando:\n- Diseño moderno y responsive adaptado a todos los dispositivos.\n- Componentes reutilizables.\n- Optimización de rendimiento para una carga rápida y fluida.\n\n### 2. SEO y Meta Tags\nImplementé buenas prácticas de **SEO técnico** mejorar la presencia del sitio en buscadores y redes sociales.\n\n### 3. Estilos y Diseño Visual\nUtilicé **SCSS** para crear un sistema de estilos modular y mantenible, con una estética visual alineada a la identidad de marca de BeatRide.\n\n### 4. Despliegue con Docker\nConfiguré el entorno de despliegue utilizando **Docker**, garantizando portabilidad y consistencia entre ambientes de desarrollo y producción.\n",
-        "role": "Frontend Developer",
-        "title": "BeatRide - Landing Page"
-      },
       "beatridePlatform": {
         "description": "BeatRide es una plataforma avanzada de ruteo comercial y logístico. En este proyecto, lideré el diseño y la implementación de la arquitectura del frontend, además de participar activamente en la optimización del backend para el manejo de datos a gran escala y algoritmos de clustering logístico.",
-        "details": "### 1. Arquitectura de Frontend desde Cero\nDiseñé e implementé la arquitectura completa del frontend utilizando **Angular**, tomando como base los diseños visuales de Figma. El reto principal fue crear una estructura modular, escalable y mantenible que permitiera integrar complejas capas de visualización geográfica.\n\n### 2. Visualización de Datos de Alto Rendimiento\nDesarrollé un sistema capaz de representar **miles de clientes y puntos de interés simultáneamente** en el mapa sin degradar la experiencia del usuario. Esto se logró mediante:\n- Optimización del ciclo de renderizado de Angular.\n- Gestión eficiente de capas en Google Maps API.\n- Minimizando el DOM footprint para asegurar una interactividad fluida (high FPS).\n\n### 3. Data & Geospatial Processing\n\nApoyé al equipo de backend mediante la creación de scripts en **Python** enfocados en la preparación y estructuración de datos geoespaciales para el motor de ruteo:\n\n- **Procesamiento de OpenStreetMaps (OSM)**: Extracción, limpieza y transformación de datos cartográficos para su integración en el sistema de ruteo.\n- **Análisis geoespacial y numérico**: Uso de **NumPy**, **Pandas** y **GeoPandas** para el tratamiento eficiente de datos de ubicaciones de clientes y generación de estructuras optimizadas para cálculo posterior.\n\n\n### 4. Optimization & Routing Algorithms\n\nParticipé en la investigación y desarrollo de la lógica de negocio técnica en **C++** y **Python**, enfocada en optimización geoespacial y eficiencia computacional aplicada a problemas logísticos.\n\n- **Optimización de distancias y rutas**: Implementación de algoritmos como Dijkstra y uso de **SciPy** para calcular distancias entre puntos clave, utilizando aproximaciones estratégicas para reducir el costo computacional y mejorar el rendimiento general del sistema.\n\n- **Modelado bajo restricciones operativas**: Diseño de soluciones considerando variables dinámicas como capacidad de vehículos, asignación de empleados y carga operativa.\n\n- **Clustering logístico a gran escala**: Desarrollo de procesos de clusterización sobre datasets de más de 10 000 clientes para equipos de múltiples empleados. La estrategia consistía en una segmentación jerárquica: primero por categoría (tipo de producto o zona: rural, urbana, etc.) y posteriormente por empleado, considerando geografía real y distancias de ruta efectivas.\n\n- **Implementación de alto rendimiento**: Creación de scripts optimizados que el backend utiliza para ejecutar cálculos complejos de manera eficiente, garantizando rutas equilibradas y minimización de costos operativos.\n\n\n## Resultados e Impacto\nGracias a la nueva arquitectura de frontend y la optimización de datos:\n - El tiempo de carga de escenarios masivos se redujo significativamente.\n - La plataforma permite ahora una toma de decisiones en tiempo real sobre miles de puntos geoespaciales.\n - El motor de clustering proporciona soluciones logísticas más precisas y adaptadas a la realidad del terreno.\n",
+        "details": "### 1. Arquitectura de Frontend desde Cero\nDiseñé e implementé la arquitectura completa del frontend utilizando **Angular**, tomando como base los diseños visuales de Figma. El reto principal fue crear una estructura modular, escalable y mantenible que permitiera integrar complejas capas de visualización geográfica.\n\n### 2. Visualización de Datos de Alto Rendimiento\nDesarrollé un sistema capaz de representar **miles de clientes y puntos de interés simultáneamente** en el mapa sin degradar la experiencia del usuario. Esto se logró mediante:\n- Optimización del ciclo de renderizado de Angular.\n- Gestión eficiente de capas en Google Maps API.\n- Minimizando el DOM footprint para asegurar una interactividad fluida (high FPS).\n\n### 3. Data & Geospatial Processing\n\nApoyé al equipo de backend mediante la creación de scripts en **Python** enfocados en la preparación y estructuración de datos geoespaciales para el motor de ruteo:\n\n- **Procesamiento de OpenStreetMaps (OSM)**: Extracción, limpieza y transformación de datos cartográficos para su integración en el sistema de ruteo.\n- **Análisis geoespacial y numérico**: Uso de **NumPy**, **Pandas** y **GeoPandas** para el tratamiento eficiente de datos de ubicaciones de clientes y generación de estructuras optimizadas para cálculo posterior.\n\n\n### 4. Optimization & Routing Algorithms\n\nParticipé en la investigación y desarrollo de la lógica de negocio técnica en **C++** y **Python**, enfocada en optimización geoespacial y eficiencia computacional aplicada a problemas logísticos.\n\n- **Optimización de distancias y rutas**: Implementación de algoritmos como Dijkstra y uso de **SciPy** para calcular distancias entre puntos clave, utilizando aproximaciones estratégicas para reducir el costo computacional y mejorar el rendimiento general del sistema.\n\n- **Modelado bajo restricciones operativas**: Diseño de soluciones considerando variables dinámicas como capacidad de vehículos, asignación de empleados y carga operativa.\n\n- **Clustering logístico a gran escala**: Desarrollo de procesos de clusterización sobre datasets de más de 10 000 clientes para equipos de múltiples empleados. La estrategia consistía en una segmentación jerárquica: primero por categoría (tipo de producto o zona: rural, urbana, etc.) y posteriormente por empleado, considerando geografía real y distancias de ruta efectivas.\n\n- **Implementación de alto rendimiento**: Creación de scripts optimizados que el backend utiliza para ejecutar cálculos complejos de manera eficiente, garantizando rutas equilibradas y minimización de costos operativos.\n\n### 5. Landing corporativa\nDiseñé y construí la landing de BeatRide como una SPA en **React** que explica la propuesta de valor: optimización de rutas de venta, distribución y ejecución en campo. Componentes reutilizables, **SEO técnico**, estilos modulares en **SCSS** y despliegue con **Docker**.\n\n## Resultados e Impacto\nGracias a la nueva arquitectura de frontend y la optimización de datos:\n - El tiempo de carga de escenarios masivos se redujo significativamente.\n - La plataforma permite ahora una toma de decisiones en tiempo real sobre miles de puntos geoespaciales.\n - El motor de clustering proporciona soluciones logísticas más precisas y adaptadas a la realidad del terreno.\n\n### Enlaces\n- [Plataforma](https://platform.beatride.co/)\n- [Landing](https://beatride.co/)\n",
         "role": "Full Stack Engineer",
         "title": "BeatRide – Plataforma de Gestión Logística"
+      },
+      "inerxiaPlatform": {
+        "description": "Plataforma que reúne lo que un ISP opera con herramientas sueltas: facturación y cobranza, pagos, contratos, automatización de la red y agentes de IA de voz y WhatsApp. Construyo el backend con DDD, arquitectura hexagonal y eventos, y llevo cada funcionalidad de la conversación con el operador hasta producción.",
+        "details": "### 1. El problema del operador\nUn ISP pequeño o mediano factura, cobra, corta y reconecta el servicio y atiende a sus clientes con herramientas que no se hablan entre sí: hojas de cálculo, un software de facturación, la consola de cada OLT y el WhatsApp del celular. Cada paso manual es dinero que se pierde o un cliente que se va.\n\n### 2. Arquitectura: DDD, hexagonal y eventos\n- **Dominios separados:** facturación, cobranza, pagos, contratos, red y agentes de IA evolucionan cada uno por su lado, con su propio lenguaje.\n- **Puertos y adaptadores:** cada sistema externo (pasarelas de pago, facturación electrónica, OLTs, WhatsApp, voz, Claude API) entra por un adaptador. La lógica de negocio no depende de ningún proveedor, y sumar uno nuevo no la toca.\n- **Eventos:** los procesos masivos, como generar los cobros del mes o lanzar una campaña, corren por colas en **RabbitMQ** sin bloquear la operación.\n\n### 3. Lo que construí\n- **Facturación electrónica y cobranza:** ciclos de cobro, prorrateo, vencimientos, corte y reconexión.\n- **Automatización de red:** activación, suspensión y diagnóstico de servicios en OLT/ONU.\n- **Agentes de IA de voz y WhatsApp:** orquestación de campañas, análisis después de cada llamada y sincronización con el CRM.\n- **Sistema de diseño:** primitivos y componentes compuestos documentados en **Storybook**, la base visual de la aplicación en **Next.js**.\n- **Centro de ayuda en Mintlify:** más de 70 guías para los operadores, publicadas también como servidor **MCP** para que los agentes de IA consulten la documentación. Un conjunto de evals comprueba que la búsqueda devuelva la página correcta.\n\n### 4. Cómo trabajo\n- **Forward deployed:** me siento con los operadores, convierto sus problemas en producto y respondo por él en producción, con **Grafana, Loki y Prometheus**.\n- **IA con barandas:** trabajo a diario con agentes de IA. La velocidad viene de los agentes y la confiabilidad, del proceso: spec antes del código, revisión de cada cambio y tests unitarios, de integración, e2e y de mutación (**Stryker**), más pruebas de carga con **k6**.\n\n### Enlaces\n- [Sitio de Inerxia](https://www.inerxia.ai/)\n- [Plataforma](https://app.inerxia.co)\n- [Centro de ayuda](https://inerxia.mintlify.app)\n",
+        "role": "Founding Forward Deployed Engineer",
+        "title": "Inerxia – Sistema operativo para ISPs"
       }
     },
     "subtitle": "Una selección de productos en los que he participado, desde landing pages hasta plataformas de gestión."
@@ -78,16 +88,23 @@
   },
   "skills": {
     "categories": {
+      "ai": "Inteligencia artificial",
       "apis": "APIs",
-      "cicd": "CI/CD",
+      "architecture": "Arquitectura",
+      "data": "Datos y mensajería",
       "frameworks": "Frameworks",
       "languages": "Lenguajes",
       "libraries": "Librerías",
       "markup": "Markup y Estilos",
-      "platforms": "Plataformas",
+      "platforms": "Plataformas y CI/CD",
+      "testing": "Testing y observabilidad",
       "tools": "Herramientas"
     },
     "eyebrow": "Stack técnico",
+    "items": {
+      "aiAgents": "Agentes de voz y WhatsApp",
+      "aiAssisted": "Desarrollo asistido por IA"
+    },
     "subtitle": "Las herramientas con las que trabajo a diario, agrupadas por dominio."
   }
 }
