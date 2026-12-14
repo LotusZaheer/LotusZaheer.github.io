@@ -23,7 +23,7 @@
                     <img [src]="skill.icon" [alt]="skill.name" class="skill-tech-icon"
                         loading="lazy" decoding="async">
                     }
-                    {{ skill.name }}
+                    {{ skill.name | translate }}
                 </span>
                 }
                 @if (cat.skills.length === 0) {

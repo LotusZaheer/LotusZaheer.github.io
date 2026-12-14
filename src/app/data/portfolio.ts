@@ -94,135 +94,122 @@ export const contactMethods: Link[] = [
 
 export const skillCategories: SkillCategory[] = [
   {
+    name: 'skills.categories.architecture',
+    skills: [
+      { name: 'Domain-Driven Design' },
+      { name: 'Hexagonal Architecture' },
+      { name: 'Event-Driven Architecture' }
+    ]
+  },
+  {
     name: 'skills.categories.languages',
     skills: [
-      {
-        name: 'C++',
-        icon: 'media/skills/cpp.svg'
-      },
-      {
-        name: 'JavaScript',
-        icon: 'media/skills/javascript.png'
-      },
-      {
-        name: 'Python',
-        icon: 'media/skills/python.svg'
-      },
-      {
-        name: 'TypeScript',
-        icon: 'media/skills/typescript.svg'
-      }
+      { name: 'C++', icon: 'media/skills/cpp.svg' },
+      { name: 'JavaScript', icon: 'media/skills/javascript.png' },
+      { name: 'Python', icon: 'media/skills/python.svg' },
+      { name: 'TypeScript', icon: 'media/skills/typescript.svg' }
+    ]
+  },
+  {
+    name: 'skills.categories.ai',
+    skills: [
+      { name: 'Claude API', icon: 'media/skills/claude.png' },
+      { name: 'MCP', icon: 'media/skills/mcp.svg' },
+      { name: 'skills.items.aiAgents' },
+      { name: 'skills.items.aiAssisted' }
     ]
   },
   {
     name: 'skills.categories.frameworks',
     skills: [
-      {
-        name: 'Angular',
-        icon: 'media/skills/angular.svg'
-      },
-      {
-        name: 'React',
-        icon: 'media/skills/react.png'
-      }
+      { name: 'Angular', icon: 'media/skills/angular.svg' },
+      { name: 'Hono', icon: 'media/skills/hono.svg' },
+      { name: 'Next.js', icon: 'media/skills/nextjs.png' },
+      { name: 'Node.js', icon: 'media/skills/nodejs.svg' },
+      { name: 'React', icon: 'media/skills/react.png' }
+    ]
+  },
+  {
+    name: 'skills.categories.data',
+    skills: [
+      { name: 'Drizzle ORM', icon: 'media/skills/drizzle.png' },
+      { name: 'PostgreSQL', icon: 'media/skills/postgresql.svg' },
+      { name: 'RabbitMQ', icon: 'media/skills/rabbitmq.svg' }
+    ]
+  },
+  {
+    name: 'skills.categories.testing',
+    skills: [
+      { name: 'Grafana', icon: 'media/skills/grafana.svg' },
+      { name: 'k6', icon: 'media/skills/k6.svg' },
+      { name: 'Loki', icon: 'media/skills/loki.png' },
+      { name: 'Prometheus', icon: 'media/skills/prometheus.svg' },
+      { name: 'Stryker', icon: 'media/skills/stryker.svg' },
+      { name: 'Vitest', icon: 'media/skills/vitest.svg' }
     ]
   },
   {
     name: 'skills.categories.markup',
     skills: [
-      {
-        name: 'CSS',
-        icon: 'media/skills/css.webp'
-      },
-      {
-        name: 'HTML',
-        icon: 'media/skills/html.png'
-      },
-      {
-        name: 'SCSS',
-        icon: 'media/skills/scss.png'
-      }
+      { name: 'CSS', icon: 'media/skills/css.webp' },
+      { name: 'HTML', icon: 'media/skills/html.png' },
+      { name: 'SCSS', icon: 'media/skills/scss.png' },
+      { name: 'Tailwind CSS', icon: 'media/skills/tailwind.svg' }
     ]
   },
   {
     name: 'skills.categories.libraries',
     skills: [
-      {
-        name: 'GeoPandas',
-        icon: 'media/skills/geopandas.webp'
-      },
-      {
-        name: 'Numpy',
-        icon: 'media/skills/numpy.svg'
-      },
-      {
-        name: 'OR-Tools',
-        icon: 'media/skills/or-tools.png'
-      },
-      {
-        name: 'Pandas',
-        icon: 'media/skills/pandas.svg'
-      },
-      {
-        name: 'Pyomo',
-        icon: 'media/skills/pyomo.png'
-      },
-      {
-        name: 'RxJS',
-        icon: 'media/skills/rxjs.png'
-      },
-      {
-        name: 'Scipy',
-        icon: 'media/skills/scipy.svg'
-      }
+      { name: 'GeoPandas', icon: 'media/skills/geopandas.webp' },
+      { name: 'Numpy', icon: 'media/skills/numpy.svg' },
+      { name: 'OR-Tools', icon: 'media/skills/or-tools.png' },
+      { name: 'Pandas', icon: 'media/skills/pandas.svg' },
+      { name: 'Pyomo', icon: 'media/skills/pyomo.png' },
+      { name: 'RxJS', icon: 'media/skills/rxjs.png' },
+      { name: 'Scipy', icon: 'media/skills/scipy.svg' }
     ]
   },
   {
     name: 'skills.categories.platforms',
     skills: [
-      {
-        name: 'Docker',
-        icon: 'media/skills/docker.png'
-      }
+      { name: 'AWS', icon: 'media/skills/aws.png' },
+      { name: 'Docker', icon: 'media/skills/docker.png' },
+      { name: 'GitHub Actions', icon: 'media/skills/github-actions.png' }
     ]
   },
   {
     name: 'skills.categories.apis',
     skills: [
-      {
-        name: 'Google Maps',
-        icon: 'media/skills/google-maps.svg'
-      },
-      {
-        name: 'OpenStreetMap',
-        icon: 'media/skills/openstreetmap.svg'
-      }
+      { name: 'Google Maps', icon: 'media/skills/google-maps.svg' },
+      { name: 'OpenStreetMap', icon: 'media/skills/openstreetmap.svg' }
     ]
   },
   {
     name: 'skills.categories.tools',
     skills: [
-      {
-        name: 'i18n'
-      },
-      {
-        name: 'Vite',
-        icon: 'media/skills/vite.png'
-      }
-    ]
-  },
-  {
-    name: 'skills.categories.cicd',
-    skills: [
-      {
-        name: 'GitHub Actions',
-        icon: 'media/skills/github-actions.png'
-      }
+      { name: 'i18n' },
+      { name: 'Vite', icon: 'media/skills/vite.png' }
     ]
   }
 ];
 
 export const experiences: Experience[] = [
+  {
+    company: 'Inerxia',
+    company_url: 'https://www.inerxia.ai/',
+    role_key: 'experience.items.inerxia.role',
+    duration_key: 'experience.items.inerxia.duration',
+    location_key: 'experience.items.inerxia.location',
+    description_key: 'experience.items.inerxia.description',
+    bullets_keys: [
+      'experience.items.inerxia.bullet1',
+      'experience.items.inerxia.bullet2',
+      'experience.items.inerxia.bullet3',
+      'experience.items.inerxia.bullet4'
+    ],
+    stack: ['TypeScript', 'Node.js', 'Hono', 'PostgreSQL', 'Drizzle ORM', 'RabbitMQ', 'Next.js', 'AWS', 'Claude API', 'Grafana'],
+    is_current: true
+  },
   {
     company: 'OrusXpert SAS',
     role_key: 'experience.items.orusxpert.role',
@@ -242,13 +229,49 @@ export const experiences: Experience[] = [
 
 export const projects: Project[] = [
   {
+    id: 'inerxiaPlatform',
+    title: 'projects.items.inerxiaPlatform.title',
+    description: 'projects.items.inerxiaPlatform.description',
+    role: 'projects.items.inerxiaPlatform.role',
+    company: 'Inerxia',
+    companyUrl: 'https://www.inerxia.ai/',
+    images: [
+      'media/projects/inerxia-site-1.webp',
+      'media/projects/inerxia-help-center-1.webp',
+      'media/projects/inerxia-architecture.svg'
+    ],
+    liveUrl: 'https://www.inerxia.ai/',
+    featured: true,
+    additional_info: 'projects.items.inerxiaPlatform.details',
+    skills: [
+      'TypeScript',
+      'Node.js',
+      'Hono',
+      'Next.js',
+      'Tailwind CSS',
+      'PostgreSQL',
+      'Drizzle ORM',
+      'RabbitMQ',
+      'AWS',
+      'Claude API',
+      'MCP',
+      'Grafana',
+      'Vitest',
+      'Stryker',
+      'k6',
+      'Domain-Driven Design',
+      'Hexagonal Architecture',
+      'Event-Driven Architecture'
+    ]
+  },
+  {
     id: 'beatridePlatform',
     title: 'projects.items.beatridePlatform.title',
     description: 'projects.items.beatridePlatform.description',
     role: 'projects.items.beatridePlatform.role',
     company: 'OrusXpert',
     companyUrl: 'https://orusxpert.co/home',
-    images: ['media/projects/beatride-platform-1.png'],
+    images: ['media/projects/beatride-platform-1.png', 'media/projects/beatride-landing-1.jpeg'],
     liveUrl: 'https://platform.beatride.co/',
     featured: true,
     additional_info: 'projects.items.beatridePlatform.details',
@@ -256,7 +279,9 @@ export const projects: Project[] = [
       'Python',
       'C++',
       'TypeScript',
+      'JavaScript',
       'Angular',
+      'React',
       'HTML',
       'SCSS',
       'RxJS',
@@ -270,17 +295,5 @@ export const projects: Project[] = [
       'Google Maps',
       'OpenStreetMap'
     ]
-  },
-  {
-    id: 'beatrideLanding',
-    title: 'projects.items.beatrideLanding.title',
-    description: 'projects.items.beatrideLanding.description',
-    role: 'projects.items.beatrideLanding.role',
-    company: 'OrusXpert',
-    companyUrl: 'https://orusxpert.co/',
-    images: ['media/projects/beatride-landing-1.jpeg'],
-    liveUrl: 'https://beatride.co/',
-    additional_info: 'projects.items.beatrideLanding.details',
-    skills: ['React', 'JavaScript', 'SCSS', 'Docker']
   }
 ];
